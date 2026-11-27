@@ -1,0 +1,1 @@
+Ich habe bei unötig langen Aufgaben die einfach nur kopieren und pasten oder was in der Art sind Ki genutzt.

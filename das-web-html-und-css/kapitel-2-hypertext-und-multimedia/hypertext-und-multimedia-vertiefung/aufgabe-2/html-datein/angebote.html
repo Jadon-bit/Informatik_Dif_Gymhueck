@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Möbelangebote | Jeffs Möbelhaus</title>
+</head>
+<body>
+    <header>
+        <h1>Jeffs Möbelhaus</h1>
+        <p>Entdecke unsere Möbelangebote. Wähle ein Möbelstück aus, um weitere Informationen zu sehen.</p>
+        <p><a href="./Lizenzen.html">Lizenzen</a></p>
+    </header>
+
+    <main>
+        <section aria-label="Möbelangebote">
+            <article>
+                <a href="./bed-modern.html"><img src="../../aufgabe-3/moebel-bilder/bed-modern.svg" alt="Modernes Bett" width="210" height="169"></a>
+                <h2><a href="./bed-modern.html">Modernes Bett</a></h2>
+                <p>Bettgestell aus hellem Eichenholz mit gepolstertem Kopfteil. Liegefläche: 180 x 200 cm.</p>
+                <p>799 Euro</p>
+            </article>
+            <article>
+                <a href="./filing-cabinet.html"><img src="../../aufgabe-3/moebel-bilder/filing-cabinet.svg" alt="Aktenschrank" width="210" height="169"></a>
+                <h2><a href="./filing-cabinet.html">Aktenschrank</a></h2>
+                <p>Abschließbarer Aktenschrank aus Stahl mit vier Schubladen.</p>
+                <p>249 Euro</p>
+            </article>
+            <article>
+                <a href="./dresser.html"><img src="../../aufgabe-3/moebel-bilder/dresser.svg" alt="Kommode" width="210" height="169"></a>
+                <h2><a href="./dresser.html">Kommode</a></h2>
+                <p>Praktischer Stauraum mit mehreren Schubladen für Kleidung und Alltagsgegenstände.</p>
+                <p>Preis auf Anfrage</p>
+            </article>
+            <article>
+                <a href="./dresser-axo.html"><img src="../../aufgabe-3/moebel-bilder/dresser-axo.svg" alt="Kommode in Axonometrie" width="210" height="169"></a>
+                <h2><a href="./dresser-axo.html">Kommode in Axonometrie</a></h2>
+                <p>Kommode in Nussbaumoptik mit sechs Schubladen, aus einer anderen Perspektive.</p>
+                <p>329 Euro</p>
+            </article>
+            <article>
+                <a href="./desk.html"><img src="../../aufgabe-3/moebel-bilder/desk.svg" alt="Schreibtisch" width="210" height="169"></a>
+                <h2><a href="./desk.html">Schreibtisch</a></h2>
+                <p>Schreibtisch aus Buchenholz mit zwei Schubladen und großer Arbeitsfläche.</p>
+                <p>279 Euro</p>
+            </article>
+            <article>
+                <a href="./cupboard.html"><img src="../../aufgabe-3/moebel-bilder/cupboard.svg" alt="Schrank" width="210" height="169"></a>
+                <h2><a href="./cupboard.html">Schrank</a></h2>
+                <p>Kleiderschrank mit zwei Türen und fünf Einlegeböden.</p>
+                <p>449 Euro</p>
+            </article>
+            <article>
+                <a href="./chair.html"><img src="../../aufgabe-3/moebel-bilder/chair.svg" alt="Stuhl" width="210" height="169"></a>
+                <h2><a href="./chair.html">Stuhl</a></h2>
+                <p>Holzstuhl mit bequemem, dunkelgrünem Sitzpolster.</p>
+                <p>99 Euro</p>
+            </article>
+            <article>
+                <a href="./cabinet.html"><img src="../../aufgabe-3/moebel-bilder/cabinet.svg" alt="Sideboard" width="210" height="169"></a>
+                <h2><a href="./cabinet.html">Sideboard</a></h2>
+                <p>Sideboard in heller Holzoptik mit drei Türen und verstellbaren Einlegeböden.</p>
+                <p>399 Euro</p>
+            </article>
+            <article>
+                <a href="./cabinet-axo.html"><img src="../../aufgabe-3/moebel-bilder/cabinet-axo.svg" alt="Sideboard in Axonometrie" width="210" height="169"></a>
+                <h2><a href="./cabinet-axo.html">Sideboard in Axonometrie</a></h2>
+                <p>Dasselbe Sideboard mit drei Türen, aus einer anderen Perspektive.</p>
+                <p>399 Euro</p>
+            </article>
+            <article>
+                <a href="./table.html"><img src="../../aufgabe-3/moebel-bilder/table.svg" alt="Tisch" width="210" height="169"></a>
+                <h2><a href="./table.html">Tisch</a></h2>
+                <p>Esstisch in Eichenoptik für bis zu sechs Personen.</p>
+                <p>349 Euro</p>
+            </article>
+        </section>
+
+        <section aria-labelledby="musik-titel">
+            <h2 id="musik-titel">Minecraft Classic Musik</h2>
+            <p>Alle Musiktitel werden automatisch in zufälliger Reihenfolge abgespielt.</p>
+            <audio id="hintergrundmusik" autoplay preload="auto" aria-label="Minecraft Classic Musik"></audio>
+            <p id="musik-status" role="status">Zufällige Wiedergabe wird gestartet.</p>
+        </section>
+    </main>
+<!--Das hier darunter wurde mit Ki gemacht weil ich es cool fande und ich noch nicht wusste wie es geht.-->
+    <script>
+        const hintergrundmusik = document.getElementById("hintergrundmusik");
+        const musikStatus = document.getElementById("musik-status");
+        const songs = [
+            "01 Calm 1.mp3",
+            "02 Calm 2.mp3",
+            "03 Calm 3.mp3",
+            "04 Piano 1.mp3",
+            "05 Piano 2.mp3",
+            "06 Piano 3.mp3",
+            "07 Boo.mp3",
+            "08 Hal 1.mp3",
+            "09 Hal 2.mp3",
+            "10 Hal 3.mp3",
+            "11 Hal 4.mp3",
+            "12 Nuance 1.mp3",
+            "13 Nuance 2.mp3",
+            "15 Cat (Green LP).mp3",
+            "16 Minecraft Is Acid.mp3"
+        ];
+
+        function mischeSongs() {
+            for (let i = songs.length - 1; i > 0; i--) {
+                const zufall = Math.floor(Math.random() * (i + 1));
+                [songs[i], songs[zufall]] = [songs[zufall], songs[i]];
+            }
+        }
+
+        mischeSongs();
+        let songIndex = 0;
+
+        function setzeSong() {
+            hintergrundmusik.src = "../minecraft-classic-soundtrack/" + encodeURIComponent(songs[songIndex]);
+        }
+
+        setzeSong();
+        hintergrundmusik.addEventListener("play", function () {
+            musikStatus.textContent = "Musik wird abgespielt.";
+        });
+        hintergrundmusik.addEventListener("error", function () {
+            musikStatus.textContent = "Die Musikdatei konnte nicht geladen werden.";
+        });
+        hintergrundmusik.addEventListener("ended", function () {
+            const letzterSong = songs[songIndex];
+            songIndex++;
+            if (songIndex >= songs.length) {
+                mischeSongs();
+                if (songs[0] === letzterSong) {
+                    const andererIndex = 1 + Math.floor(Math.random() * (songs.length - 1));
+                    [songs[0], songs[andererIndex]] = [songs[andererIndex], songs[0]];
+                }
+                songIndex = 0;
+            }
+            setzeSong();
+            hintergrundmusik.play().catch(function (fehler) {
+                console.error("Der nächste Musiktitel konnte nicht gestartet werden.", fehler);
+                musikStatus.textContent = "Der nächste Musiktitel konnte nicht automatisch gestartet werden.";
+            });
+        });
+        hintergrundmusik.play().catch(function (fehler) {
+            console.warn("Der Browser hat die automatische Wiedergabe blockiert.", fehler);
+            musikStatus.textContent = "Der Browser blockiert die automatische Wiedergabe.";
+        });
+    </script>
+</body>
+</html>
