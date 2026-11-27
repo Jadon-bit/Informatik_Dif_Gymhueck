@@ -1,0 +1,47 @@
+<!--Keine Fehler Korrigiert-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Element head is missing a required instance of child element title.Es braucht einen titel damit es nicht Den Dateinamen mit Endung html als Title nimmt.-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+<!--End tag h2 seen, but there were open elements.Die Schriftgröße ist nicht rightig definiert es gibt h1 und h2 html weiß also nicht welche größe es nehmen soll.-->  
+    <h1>Meine tolle Webseite</h2>
+    <p>Text</p>
+<!-- Element ul not allowed as child of element ol in this context. (Suppressing further errors from this subtree.Ul und ol sind beide verschieden Sachen man kann nicht beide gleichzeitig nutzen weil sie verschieden Sachen sind.-->
+<!--End tag for body seen, but there were unclosed elements.ul muss geclosed werden damit man definiert was in einer unorderd List sein soll.-->
+<!--Unclosed element ol.Es warted bis ein neus ol kommt was closed ist aber es gibt nur ein unclosed ol am afang und unclosed ul am Ende.-->
+<ol>
+    <li>Zimmer aufräumen
+    <li>Hausaufgaben machen<br>Mit Bello Gassi gehen</li>
+    <li>Spülmaschine ausräumen</li>
+<!--Unclosed element ul.Es warted bis ein neus ul kommt was closed ist aber es gibt nur ein unclosed ol am afang und unclosed ul am Ende.-->
+<!--End tag for body seen, but there were unclosed elements.ul muss geclosed werden damit definiert was in die ul gehört.-->
+<ul>
+</body>
+</html>
+
+<!--Alle Fehler Korriegiert.-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Hallo Jonathan</title>  
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+    <h1>Meine tolle Webseite</h1>
+    <p>Elden Lord</p>
+<ol>
+    <li>Zimmer aufräumen</li>
+    <li>Hausaufgaben machen</li>
+    <li>Mit Bello Gassi gehen</li>
+    <li>Spülmaschine ausräumen</li>
+</ol>
+</body>
+</html>
+
+Die Auszeichnung <h1>Heute regnet es.</h1> ist syntaktisch korrekt, aber inhaltlich unpassend, wenn der Satz nur normaler Fließtext ist. 
+Ein <h1> kennzeichnet die wichtigste Überschrift einer Seite. Für einen gewöhnlichen Satz wäre <p>Heute regnet es.</p> geeignete
