@@ -1,0 +1,17 @@
+Kriterium                   | Rastergrafik                  | Vektorgrafik
+----------------------------+-------------------------------+---------------------------
+Wie wird ein Bild           | Als feste Raster aus          | Als mathematische Formeln
+jeweils gespeichert?        | einzelnen Bildpunkt           | (Linien, Kurven, Punkte
+                            | (Pixeln) mit Farbwerten.      | und Flächen).
+                            |                               | 
+----------------------------+-------------------------------+---------------------------
+Was passiert beim           | Das Bild wird unscharf        | Das Bild bleibt gestochen
+Vergrößern?                 | und "pixelig" (Treppen-       | scharf, da es verlustfrei
+                            | stufen werden sichtbar).      | neu berechnet wird.
+                            |                               | 
+----------------------------+-------------------------------+---------------------------
+Wofür eignet sich           | Für detailreiche Fotos,       | Für Logos, Icons,
+welche Art?                 | komplexe Farbverläufe         | Schriften, technische
+                            | und digitale Malerei.         | Zeichnungen und Plakate.
+                            |                               | 
+----------------------------+-------------------------------+---------------------------
