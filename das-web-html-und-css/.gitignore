@@ -1,4 +1,4 @@
 copilot.exe
-.zip
+*.zip
 bin/
 .env
